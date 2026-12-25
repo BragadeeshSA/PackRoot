@@ -6,6 +6,8 @@ Medicines are identified by the pack, but they are moved in cartons and boxes. I
 
 The contract runs on Hyperledger Besu with the QBFT consensus protocol, which is used without any change.
 
+**New here?** The [project flow](docs/PROJECT_FLOW.md) explains the idea, the code and all that was tried, with diagrams.
+
 ## Main results
 
 | Question | Result |
@@ -24,6 +26,7 @@ All nodes were run on one computer with two processor cores. Gas does not depend
 
 | Folder | Content |
 |---|---|
+| `docs/` | [`PROJECT_FLOW.md`](docs/PROJECT_FLOW.md): description of the work with flow diagrams |
 | `src/` | `MedicineChain.sol`: PackRoot. `Linked.sol`: comparison design in which every pack has a record from the beginning; its calls for many packs are also used for the flat design. `Tokens.sol`: token systems for comparison |
 | `test/` | Random tests against a separate record, gas measurements, worked example of the paper |
 | `bench/` | Tests on running Besu networks |
