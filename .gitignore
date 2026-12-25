@@ -1,0 +1,7 @@
+/out/
+/cache/
+/lib/
+/data/
+/solc
+__pycache__/
+results/try_*

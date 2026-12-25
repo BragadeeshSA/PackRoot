@@ -1,0 +1,5 @@
+aiohttp
+requests
+eth-account
+eth-abi
+eth-utils

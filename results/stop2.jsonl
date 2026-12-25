@@ -1,0 +1,3 @@
+{"rep": 0, "sent": 2880, "confirmed": 2880, "refused": 0, "blocks_while_stopped": 0, "resume_s": 73.013192653656, "max_delay": 97.61817860603333, "nodes_equal": true}
+{"rep": 1, "sent": 2880, "confirmed": 2880, "refused": 0, "blocks_while_stopped": 0, "resume_s": 70.17703557014465, "max_delay": 90.79534888267517, "nodes_equal": true}
+{"rep": 2, "sent": 2880, "confirmed": 2880, "refused": 0, "blocks_while_stopped": 0, "resume_s": 72.20579600334167, "max_delay": 96.36084365844727, "nodes_equal": true}

@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If this software is used, please cite it as below."
+title: "PackRoot: a blockchain framework for pack, carton and box traceability in medicine supply chains"
+type: software
+authors:
+  - family-names: "Ananthanarayanan"
+    given-names: "Bragadeesh Srinivasan"
+    orcid: "https://orcid.org/0000-0002-6736-6942"
+    affiliation: "Dr. APJ Abdul Kalam School of Engineering, Garden City University, Bengaluru, India"
+repository-code: "https://github.com/BragadeeshSA/PackRoot"
+license: MIT

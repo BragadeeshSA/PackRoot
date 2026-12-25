@@ -1,0 +1,15 @@
+[profile.default]
+solc = "0.8.30"
+evm_version = "shanghai"
+optimizer = true
+via_ir = true
+fs_permissions = [{ access = "read-write", path = "./" }]
+gas_limit = "18446744073709551615"
+memory_limit = 2000000000
+
+[invariant]
+runs = 300
+depth = 300
+fail_on_revert = true
+[lint]
+lint_on_build = false

@@ -1,0 +1,18 @@
+{"kind": "trace", "events": 6131, "blocks": 83, "handovers": 1, "record": "single record", "found": 3, "median_ms": 1.773105000211217, "p95_ms": 5.34835500002373, "max_ms": 8.713744000488077}
+{"kind": "trace", "events": 6131, "blocks": 83, "handovers": 1, "record": "PackRoot, from a box", "found": 7, "median_ms": 6.080678000216722, "p95_ms": 13.93967599960888, "max_ms": 42.89155600054073}
+{"kind": "trace", "events": 6131, "blocks": 83, "handovers": 3, "record": "single record", "found": 7, "median_ms": 1.4408350007215631, "p95_ms": 2.0036169999002595, "max_ms": 5.640842000502744}
+{"kind": "trace", "events": 6131, "blocks": 83, "handovers": 3, "record": "PackRoot, from a box", "found": 11, "median_ms": 6.571998000254098, "p95_ms": 13.902605999646767, "max_ms": 29.296033000719035}
+{"kind": "trace", "events": 6131, "blocks": 83, "handovers": 5, "record": "single record", "found": 11, "median_ms": 1.5912720000414993, "p95_ms": 5.21013999969, "max_ms": 6.7879600001106155}
+{"kind": "trace", "events": 6131, "blocks": 83, "handovers": 5, "record": "PackRoot, from a box", "found": 15, "median_ms": 5.963180999970064, "p95_ms": 12.946369999554008, "max_ms": 37.73406700020132}
+{"kind": "holders", "events": 6131, "blocks": 83, "packs": 96, "median_ms": 29.98157500041998, "p95_ms": 45.758022999507375, "max_ms": 76.91636399977142}
+{"kind": "holders", "events": 6131, "blocks": 83, "packs": 384, "median_ms": 55.0700110006801, "p95_ms": 113.65605999981199, "max_ms": 141.16257399928145}
+{"kind": "holders", "events": 6131, "blocks": 83, "packs": 1152, "median_ms": 137.35296599952562, "p95_ms": 189.75980699997308, "max_ms": 236.56873700019787}
+{"kind": "trace", "events": 102131, "blocks": 175, "handovers": 1, "record": "single record", "found": 3, "median_ms": 17.391843000041263, "p95_ms": 25.02972599995701, "max_ms": 46.95913700015808}
+{"kind": "trace", "events": 102131, "blocks": 175, "handovers": 1, "record": "PackRoot, from a box", "found": 7, "median_ms": 45.65047300002334, "p95_ms": 70.34385399947496, "max_ms": 93.79841200006922}
+{"kind": "trace", "events": 102131, "blocks": 175, "handovers": 3, "record": "single record", "found": 7, "median_ms": 14.551545999893278, "p95_ms": 21.22873200005415, "max_ms": 35.20707999996375}
+{"kind": "trace", "events": 102131, "blocks": 175, "handovers": 3, "record": "PackRoot, from a box", "found": 11, "median_ms": 48.30947800019203, "p95_ms": 68.12697400073375, "max_ms": 84.10010900024645}
+{"kind": "trace", "events": 102131, "blocks": 175, "handovers": 5, "record": "single record", "found": 11, "median_ms": 16.437089000646665, "p95_ms": 23.05250600056752, "max_ms": 41.293960999610135}
+{"kind": "trace", "events": 102131, "blocks": 175, "handovers": 5, "record": "PackRoot, from a box", "found": 15, "median_ms": 53.00065400024323, "p95_ms": 77.18704099988827, "max_ms": 141.39919900026143}
+{"kind": "holders", "events": 102131, "blocks": 175, "packs": 96, "median_ms": 51.13809199974639, "p95_ms": 80.44057999995857, "max_ms": 99.37698300018383}
+{"kind": "holders", "events": 102131, "blocks": 175, "packs": 384, "median_ms": 85.75085099982971, "p95_ms": 115.90522499955114, "max_ms": 138.7411850000717}
+{"kind": "holders", "events": 102131, "blocks": 175, "packs": 1152, "median_ms": 169.95650999979262, "p95_ms": 209.6418769997399, "max_ms": 261.6436509997584}

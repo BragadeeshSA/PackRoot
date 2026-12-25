@@ -1,0 +1,304 @@
+no,name,type,doses,k,c,link,end1,early1,end2,early2,end3,early3,end4,early4,end5,early5
+0,BEVAC®,Hepatitis B,1,48,32,/prequal/vaccines/p/bevacr-0,39.52,-3.25,58.09,20.24,67.91,35.01,73.99,45.15,78.12,52.55
+1,BEVAC®,Hepatitis B (Paediatric),1,48,32,/prequal/vaccines/p/bevacr-2,39.52,-3.25,58.09,20.24,67.91,35.01,73.99,45.15,78.12,52.55
+2,PNEUBEVAX 14®,Pneumococcal (conjugate),5,48,32,/prequal/vaccines/p/pneubevax-14r,39.52,-3.25,58.09,20.24,67.91,35.01,73.99,45.15,78.12,52.55
+3,Abrysvo,Respiratory Syncytial Virus vaccine,1,25,40,/prequal/vaccines/p/abrysvo,34.8,-6.37,54.8,17.83,65.37,33.04,71.91,43.49,76.36,51.1
+4,Abrysvo,Respiratory Syncytial Virus vaccine,3,25,36,/prequal/vaccines/p/abrysvo-0,34.72,-6.4,54.73,17.79,65.3,32.99,71.85,43.43,76.3,51.04
+5,Adacel,Diphtheria-Tetanus-Pertussis (acellular),1,5,378,/prequal/vaccines/p/adacel,-5.07,-32.85,27.25,-2.6,44.34,16.42,54.92,29.48,62.11,39.01
+6,Adsorbed DT Vaccine,Diphtheria-Tetanus,10,10,210,/prequal/vaccines/p/adsorbed-dt-vaccine,19.9,-16.28,44.53,10.19,57.56,26.84,65.62,38.27,71.1,46.61
+7,Afluria®,"Influenza, seasonal (Trivalent)",10,1,80,/prequal/vaccines/p/afluriar,40.95,-1.37,57.98,21.08,66.97,35.12,72.52,44.73,76.29,51.72
+8,Afluria® Quadrivalent,"Influenza, seasonal (Quadrivalent)",10,1,80,/prequal/vaccines/p/afluriar-quadrivalent,40.95,-1.37,57.98,21.08,66.97,35.12,72.52,44.73,76.29,51.72
+9,Anflu,"Influenza, seasonal (Trivalent)",1,1,400,/prequal/vaccines/p/anflu,44.08,-0.11,61.08,22.61,70.06,36.87,75.62,46.65,79.4,53.78
+9,Anflu,"Influenza, seasonal (Trivalent)",1,50,30,/prequal/vaccines/p/anflu,39.74,-3.11,58.24,20.35,68.02,35.1,74.08,45.23,78.19,52.62
+10,BARYCELA inj.,Varicella,1,1,640,/prequal/vaccines/p/barycela-inj,44.31,-0.02,61.32,22.71,70.31,36.98,75.88,46.78,79.66,53.92
+10,BARYCELA inj.,Varicella,1,10,90,/prequal/vaccines/p/barycela-inj,19.93,-16.22,44.49,10.21,57.48,26.82,65.52,38.23,70.98,46.54
+11,BCG Freeze Dried Glutamate vaccine,BCG,10,100,40,/prequal/vaccines/p/bcg-freeze-dried-glutamate-vaccine-0,42.27,-1.47,60.03,21.65,69.42,36.18,75.24,46.16,79.19,53.44
+12,BCG Freeze Dried Glutamate vaccine,BCG,20,100,40,/prequal/vaccines/p/bcg-freeze-dried-glutamate-vaccine,42.27,-1.47,60.03,21.65,69.42,36.18,75.24,46.16,79.19,53.44
+13,BCG Vaccine,BCG,20,50,24,/prequal/vaccines/p/bcg-vaccine-1,39.74,-3.11,58.23,20.36,68.0,35.11,74.05,45.23,78.16,52.62
+14,BCG Vaccine,BCG,20,50,24,/prequal/vaccines/p/bcg-vaccine-2,39.74,-3.11,58.23,20.36,68.0,35.11,74.05,45.23,78.16,52.62
+15,BCG Vaccine,BCG,10,20,175,/prequal/vaccines/p/bcg-vaccine,32.37,-8.04,53.18,16.58,64.18,32.05,70.99,42.68,75.62,50.43
+16,BCG Vaccine,BCG,20,20,175,/prequal/vaccines/p/bcg-vaccine-0,32.37,-8.04,53.18,16.58,64.18,32.05,70.99,42.68,75.62,50.43
+18,BEVAC®,Hepatitis B,10,24,24,/prequal/vaccines/p/bevacr,34.16,-6.7,54.27,17.49,64.91,32.71,71.49,43.16,75.96,50.78
+19,BEVAC®,Hepatitis B (Paediatric),10,24,32,/prequal/vaccines/p/bevacr-1,34.27,-6.68,54.39,17.55,65.03,32.78,71.61,43.24,76.09,50.87
+21,BIOPOLIO,Polio Vaccine - Oral (OPV) Trivalent,10,25,40,/prequal/vaccines/p/biopolio-0,34.8,-6.37,54.8,17.83,65.37,33.04,71.91,43.49,76.36,51.1
+22,BIOPOLIO,Polio Vaccine - Oral (OPV) Trivalent,20,25,40,/prequal/vaccines/p/biopolio,34.8,-6.37,54.8,17.83,65.37,33.04,71.91,43.49,76.36,51.1
+23,BIOPOLIO B1/3,Polio Vaccine - Oral (OPV) Bivalent Types 1 and 3,10,25,40,/prequal/vaccines/p/biopolio-b13-0,34.8,-6.37,54.8,17.83,65.37,33.04,71.91,43.49,76.36,51.1
+24,BIOPOLIO B1/3,Polio Vaccine - Oral (OPV) Bivalent Types 1 and 3,20,25,40,/prequal/vaccines/p/biopolio-b13,34.8,-6.37,54.8,17.83,65.37,33.04,71.91,43.49,76.36,51.1
+25,"Bivalent OPV Type 1 and 3 Poliomyelitis Vaccine, Live (Oral)",Polio Vaccine - Oral (OPV) Bivalent Types 1 and 3,10,50,16,/prequal/vaccines/p/bivalent-opv-type-1-and-3-poliomyelitis-vaccine-live-oral-0,39.68,-3.12,58.15,20.33,67.91,35.07,73.95,45.18,78.06,52.56
+26,"Bivalent OPV Type 1 and 3 Poliomyelitis Vaccine, Live (Oral)",Polio Vaccine - Oral (OPV) Bivalent Types 1 and 3,20,50,16,/prequal/vaccines/p/bivalent-opv-type-1-and-3-poliomyelitis-vaccine-live-oral,39.68,-3.12,58.15,20.33,67.91,35.07,73.95,45.18,78.06,52.56
+27,Bivalent Oral Poliomyelitis Vaccine Type 1&3 (bOPV 1&3),Polio Vaccine - Oral (OPV) Bivalent Types 1 and 3,10,10,270,/prequal/vaccines/p/bivalent-oral-poliomyelitis-vaccine-type-13-bopv-13-0,19.84,-16.35,44.5,10.16,57.55,26.83,65.62,38.27,71.1,46.61
+27,Bivalent Oral Poliomyelitis Vaccine Type 1&3 (bOPV 1&3),Polio Vaccine - Oral (OPV) Bivalent Types 1 and 3,10,10,320,/prequal/vaccines/p/bivalent-oral-poliomyelitis-vaccine-type-13-bopv-13-0,19.86,-16.33,44.52,10.17,57.56,26.83,65.63,38.27,71.12,46.62
+28,Bivalent Oral Poliomyelitis Vaccine Type 1&3 (bOPV 1&3),Polio Vaccine - Oral (OPV) Bivalent Types 1 and 3,20,50,48,/prequal/vaccines/p/bivalent-oral-poliomyelitis-vaccine-type-13-bopv-13,39.79,-3.1,58.3,20.38,68.09,35.14,74.15,45.28,78.27,52.67
+28,Bivalent Oral Poliomyelitis Vaccine Type 1&3 (bOPV 1&3),Polio Vaccine - Oral (OPV) Bivalent Types 1 and 3,20,50,30,/prequal/vaccines/p/bivalent-oral-poliomyelitis-vaccine-type-13-bopv-13,39.74,-3.11,58.24,20.35,68.02,35.1,74.08,45.23,78.19,52.62
+28,Bivalent Oral Poliomyelitis Vaccine Type 1&3 (bOPV 1&3),Polio Vaccine - Oral (OPV) Bivalent Types 1 and 3,20,50,6,/prequal/vaccines/p/bivalent-oral-poliomyelitis-vaccine-type-13-bopv-13,39.15,-3.28,57.58,20.07,67.32,34.74,73.35,44.8,77.44,52.14
+29,"Bivalent type 1&3 Oral Poliomyelitis vaccine, IP (bOPV1&3)",Polio Vaccine - Oral (OPV) Bivalent Types 1 and 3,20,50,24,/prequal/vaccines/p/bivalent-type-13-oral-poliomyelitis-vaccine-ip-bopv13,39.74,-3.11,58.23,20.36,68.0,35.11,74.05,45.23,78.16,52.62
+30,Boostrix,Diphtheria-Tetanus-Pertussis (acellular),1,10,120,/prequal/vaccines/p/boostrix,20.01,-16.21,44.58,10.25,57.57,26.88,65.61,38.29,71.07,46.61
+31,Cecolin®,Human Papillomavirus (Bivalent),1,10,20,/prequal/vaccines/p/cecolinr,19.64,-16.23,43.97,10.09,56.81,26.58,64.75,37.89,70.14,46.11
+32,Celtura,"Influenza, Pandemic (H1N1)",17,10,960,/prequal/vaccines/p/celtura,19.71,-16.44,44.44,10.1,57.51,26.78,65.61,38.24,71.11,46.6
+33,Cervarix,Human Papillomavirus (Bivalent),1,100,24,/prequal/vaccines/p/cervarix,42.25,-1.47,60.0,21.64,69.39,36.17,75.2,46.14,79.15,53.42
+34,Cervarix,Human Papillomavirus (Bivalent),2,100,24,/prequal/vaccines/p/cervarix-0,42.25,-1.47,60.0,21.64,69.39,36.17,75.2,46.14,79.15,53.42
+35,CERVAVAC,Human Papillomavirus (Quadrivalent),1,50,6,/prequal/vaccines/p/cervavac,39.15,-3.28,57.58,20.07,67.32,34.74,73.35,44.8,77.44,52.14
+36,CERVAVAC,Human Papillomavirus (Quadrivalent),2,50,6,/prequal/vaccines/p/cervavac-0,39.15,-3.28,57.58,20.07,67.32,34.74,73.35,44.8,77.44,52.14
+38,CORBEVAX®,Covid-19,1,48,32,/prequal/vaccines/p/corbevaxr,39.52,-3.25,58.09,20.24,67.91,35.01,73.99,45.15,78.12,52.55
+39,COVOVAX™,Covid-19,1,50,6,/prequal/vaccines/p/covovaxtm,39.15,-3.28,57.58,20.07,67.32,34.74,73.35,44.8,77.44,52.14
+40,CYVAC,Malaria,2,50,6,/prequal/vaccines/p/cyvac,39.15,-3.28,57.58,20.07,67.32,34.74,73.35,44.8,77.44,52.14
+41,Diftet,Diphtheria-Tetanus,10,10,192,/prequal/vaccines/p/diftet,19.92,-16.27,44.54,10.2,57.56,26.84,65.62,38.27,71.09,46.6
+42,Diftet,Diphtheria-Tetanus,20,10,192,/prequal/vaccines/p/diftet-0,19.92,-16.27,44.54,10.2,57.56,26.84,65.62,38.27,71.09,46.6
+43,Diphtheria and Tetanus Vaccine Adsorbed (Paediatric),Diphtheria-Tetanus,1,50,36,/prequal/vaccines/p/diphtheria-and-tetanus-vaccine-adsorbed-paediatric,39.77,-3.11,58.27,20.37,68.06,35.13,74.11,45.26,78.23,52.65
+44,Diphtheria and Tetanus Vaccine Adsorbed (Pediatric),Diphtheria-Tetanus,10,50,24,/prequal/vaccines/p/diphtheria-and-tetanus-vaccine-adsorbed-pediatric,39.74,-3.11,58.23,20.36,68.0,35.11,74.05,45.23,78.16,52.62
+45,Diphtheria and Tetanus Vaccine Adsorbed (Pediatric),Diphtheria-Tetanus,20,25,24,/prequal/vaccines/p/diphtheria-and-tetanus-vaccine-adsorbed-pediatric-0,34.73,-6.38,54.69,17.8,65.24,32.99,71.76,43.42,76.2,51.01
+46,Diphtheria and Tetanus Vaccine Adsorbed for Adults and Adolescents,Diphtheria-Tetanus (reduced antigen content),10,50,24,/prequal/vaccines/p/diphtheria-and-tetanus-vaccine-adsorbed-adults-and-adolescents-0,39.74,-3.11,58.23,20.36,68.0,35.11,74.05,45.23,78.16,52.62
+47,Diphtheria and Tetanus Vaccine Adsorbed for Adults and Adolescents,Diphtheria-Tetanus (reduced antigen content),20,25,24,/prequal/vaccines/p/diphtheria-and-tetanus-vaccine-adsorbed-adults-and-adolescents-1,34.73,-6.38,54.69,17.8,65.24,32.99,71.76,43.42,76.2,51.01
+48,Diphtheria and Tetanus Vaccine Adsorbed for Adults and Adolescents,Diphtheria-Tetanus (reduced antigen content),1,50,36,/prequal/vaccines/p/diphtheria-and-tetanus-vaccine-adsorbed-adults-and-adolescents,39.77,-3.11,58.27,20.37,68.06,35.13,74.11,45.26,78.23,52.65
+49,Diphtheria-Tetanus-Pertussis Vaccine Adsorbed,Diphtheria-Tetanus-Pertussis (whole cell),10,50,24,/prequal/vaccines/p/diphtheria-tetanus-pertussis-vaccine-adsorbed-0,39.74,-3.11,58.23,20.36,68.0,35.11,74.05,45.23,78.16,52.62
+50,Diphtheria-Tetanus-Pertussis Vaccine Adsorbed,Diphtheria-Tetanus-Pertussis (whole cell),20,25,24,/prequal/vaccines/p/diphtheria-tetanus-pertussis-vaccine-adsorbed-1,34.73,-6.38,54.69,17.8,65.24,32.99,71.76,43.42,76.2,51.01
+51,Diphtheria-Tetanus-Pertussis Vaccine Adsorbed,Diphtheria-Tetanus-Pertussis (whole cell),1,50,36,/prequal/vaccines/p/diphtheria-tetanus-pertussis-vaccine-adsorbed,39.77,-3.11,58.27,20.37,68.06,35.13,74.11,45.26,78.23,52.65
+52,"Diphtheria, Tetanus, Pertussis and Haemophilus influenzae type b Conjugate Vaccine",Diphtheria-Tetanus-Pertussis (whole cell)-Haemophilus influenzae type b,1,50,32,/prequal/vaccines/p/diphtheria-tetanus-pertussis-and-haemophilus-influenzae-type-b-conjugate-vaccine,39.77,-3.1,58.27,20.37,68.05,35.13,74.1,45.26,78.22,52.64
+53,"Diphtheria, Tetanus, Pertussis, Hepatitis B and Haemophilus influenzae type b Conjugate Vaccine",Diphtheria-Tetanus-Pertussis (whole cell)-Hepatitis B-Haemophilus influenzae type b,1,50,32,/prequal/vaccines/p/diphtheria-tetanus-pertussis-hepatitis-b-and-haemophilus-influenzae-type-b-conjugate,39.77,-3.1,58.27,20.37,68.05,35.13,74.1,45.26,78.22,52.64
+54,"Diphtheria, Tetanus, Pertussis, Hepatitis B and Haemophilus influenzae type b Conjugate Vaccine",Diphtheria-Tetanus-Pertussis (whole cell)-Hepatitis B-Haemophilus influenzae type b,2,50,32,/prequal/vaccines/p/diphtheria-tetanus-pertussis-hepatitis-b-and-haemophilus-influenzae-type-b-conjugate-0,39.77,-3.1,58.27,20.37,68.05,35.13,74.1,45.26,78.22,52.64
+55,"Diphtheria, Tetanus, Pertussis, Hepatitis B and Haemophilus influenzae type b Conjugate Vaccine",Diphtheria-Tetanus-Pertussis (whole cell)-Hepatitis B-Haemophilus influenzae type b,10,50,24,/prequal/vaccines/p/diphtheria-tetanus-pertussis-hepatitis-b-and-haemophilus-influenzae-type-b-conjugate-1,39.74,-3.11,58.23,20.36,68.0,35.11,74.05,45.23,78.16,52.62
+56,"Diphtheria, Tetanus, Pertussis, Hepatitis B and Haemophilus influenzae type b Conjugate Vaccine Adsorbed",Diphtheria-Tetanus-Pertussis (whole cell)-Hepatitis B-Haemophilus influenzae type b,1,50,24,/prequal/vaccines/p/diphtheria-tetanus-pertussis-hepatitis-b-and-haemophilus-influenzae-type-b-conjugate-2,39.74,-3.11,58.23,20.36,68.0,35.11,74.05,45.23,78.16,52.62
+56,"Diphtheria, Tetanus, Pertussis, Hepatitis B and Haemophilus influenzae type b Conjugate Vaccine Adsorbed",Diphtheria-Tetanus-Pertussis (whole cell)-Hepatitis B-Haemophilus influenzae type b,1,50,36,/prequal/vaccines/p/diphtheria-tetanus-pertussis-hepatitis-b-and-haemophilus-influenzae-type-b-conjugate-2,39.77,-3.11,58.27,20.37,68.06,35.13,74.11,45.26,78.23,52.65
+57,"Diphtheria, Tetanus, Pertussis, Hepatitis B and Haemophilus influenzae type b Conjugate Vaccine Adsorbed",Diphtheria-Tetanus-Pertussis (whole cell)-Hepatitis B-Haemophilus influenzae type b,2,50,24,/prequal/vaccines/p/diphtheria-tetanus-pertussis-hepatitis-b-and-haemophilus-influenzae-type-b-conjugate-3,39.74,-3.11,58.23,20.36,68.0,35.11,74.05,45.23,78.16,52.62
+58,"Diphtheria, Tetanus, Pertussis, Hepatitis B and Haemophilus influenzae type b Conjugate Vaccine Adsorbed",Diphtheria-Tetanus-Pertussis (whole cell)-Hepatitis B-Haemophilus influenzae type b,10,50,24,/prequal/vaccines/p/diphtheria-tetanus-pertussis-hepatitis-b-and-haemophilus-influenzae-type-b-conjugate-4,39.74,-3.11,58.23,20.36,68.0,35.11,74.05,45.23,78.16,52.62
+59,DTP Vaccine,Diphtheria-Tetanus-Pertussis (whole cell),10,10,208,/prequal/vaccines/p/dtp-vaccine,19.91,-16.28,44.54,10.2,57.56,26.84,65.62,38.28,71.1,46.61
+61,Easyfive-TT,Diphtheria-Tetanus-Pertussis (whole cell)-Hepatitis B-Haemophilus influenzae type b,1,50,16,/prequal/vaccines/p/easyfive-tt-0,39.68,-3.12,58.15,20.33,67.91,35.07,73.95,45.18,78.06,52.56
+61,Easyfive-TT,Diphtheria-Tetanus-Pertussis (whole cell)-Hepatitis B-Haemophilus influenzae type b,1,50,60,/prequal/vaccines/p/easyfive-tt-0,39.8,-3.1,58.32,20.39,68.11,35.15,74.17,45.29,78.28,52.68
+62,Easyfive-TT,Diphtheria-Tetanus-Pertussis (whole cell)-Hepatitis B-Haemophilus influenzae type b,10,25,32,/prequal/vaccines/p/easyfive-tt,34.79,-6.37,54.77,17.83,65.33,33.03,71.86,43.46,76.3,51.07
+66,ERVEBO,"Ebola Zaire (rVSV∆G-ZEBOV-GP, live attenuated)",1,10,60,/prequal/vaccines/p/ervebo,20.01,-16.16,44.51,10.26,57.46,26.85,65.47,38.24,70.91,46.54
+67,Eupenta,Diphtheria-Tetanus-Pertussis (whole cell)-Hepatitis B-Haemophilus influenzae type b,1,10,299,/prequal/vaccines/p/eupenta,19.85,-16.34,44.51,10.16,57.55,26.83,65.62,38.27,71.11,46.61
+68,Eupenta,Diphtheria-Tetanus-Pertussis (whole cell)-Hepatitis B-Haemophilus influenzae type b,10,10,139,/prequal/vaccines/p/eupenta-0,19.92,-16.27,44.52,10.2,57.54,26.84,65.59,38.27,71.06,46.6
+69,Eupolio Inj.,Polio Vaccine - Inactivated Sabin (sIPV),1,10,318,/prequal/vaccines/p/eupolio-inj-0,19.86,-16.33,44.52,10.17,57.56,26.83,65.63,38.28,71.12,46.62
+70,Eupolio Inj.,Polio Vaccine - Inactivated Sabin (sIPV),5,10,288,/prequal/vaccines/p/eupolio-inj,19.83,-16.35,44.49,10.15,57.54,26.81,65.61,38.25,71.1,46.6
+72,Euvax B,Hepatitis B (Paediatric),1,10,220,/prequal/vaccines/p/euvax-b-1,19.94,-16.27,44.56,10.21,57.58,26.86,65.64,38.29,71.12,46.63
+73,Euvax B,Hepatitis B,1,10,220,/prequal/vaccines/p/euvax-b,19.94,-16.27,44.56,10.21,57.58,26.86,65.64,38.29,71.12,46.63
+74,Euvax B,Hepatitis B,10,10,120,/prequal/vaccines/p/euvax-b-0,20.01,-16.21,44.58,10.25,57.57,26.88,65.61,38.29,71.07,46.61
+75,Euvichol,cholera: inactivated oral,1,10,240,/prequal/vaccines/p/euvichol,19.94,-16.28,44.56,10.21,57.59,26.86,65.65,38.29,71.12,46.63
+76,Euvichol-Plus,cholera: inactivated oral,1,50,128,/prequal/vaccines/p/euvichol-plus,39.82,-3.1,58.35,20.39,68.14,35.17,74.21,45.31,78.33,52.71
+76,Euvichol-Plus,cholera: inactivated oral,1,50,64,/prequal/vaccines/p/euvichol-plus,39.81,-3.1,58.32,20.39,68.11,35.15,74.17,45.29,78.29,52.68
+77,Euvichol®-S,cholera: inactivated oral,1,50,128,/prequal/vaccines/p/euvicholr-s,39.82,-3.1,58.35,20.39,68.14,35.17,74.21,45.31,78.33,52.71
+78,FLU-M®,"Influenza, seasonal (Trivalent)",10,10,100,/prequal/vaccines/p/flu-mr,19.99,-16.21,44.55,10.24,57.53,26.86,65.57,38.27,71.03,46.59
+79,Fluzone Quadrivalent (labelled as FluQuadri in other markets),"Influenza, seasonal (Quadrivalent)",1,10,100,/prequal/vaccines/p/fluzone-quadrivalent-labelled-fluquadri-other-markets,19.99,-16.21,44.55,10.24,57.53,26.86,65.57,38.27,71.03,46.59
+81,Fluzone® (Fluprevli™ in other markets),"Influenza, seasonal (Trivalent)",10,1,100,/prequal/vaccines/p/fluzoner-trivalent,41.62,-1.09,58.66,21.39,67.66,35.47,73.22,45.12,77.0,52.15
+82,Focetria,"Influenza, Pandemic (H1N1)",10,10,80,/prequal/vaccines/p/focetria,19.99,-16.2,44.52,10.24,57.5,26.85,65.53,38.26,70.98,46.57
+83,Gardasil 9,Human Papillomavirus (Ninevalent),1,10,48,/prequal/vaccines/p/gardasil-9,19.88,-16.19,44.37,10.19,57.32,26.76,65.33,38.13,70.77,46.43
+84,Gardasil 9,Human Papillomavirus (Ninevalent),2,10,72,/prequal/vaccines/p/gardasil-9-0,19.85,-16.24,44.41,10.17,57.4,26.77,65.43,38.17,70.9,46.48
+85,Gardasil,Human Papillomavirus (Quadrivalent),1,1,144,/prequal/vaccines/p/gardasiltm,42.44,-0.76,59.5,21.76,68.52,35.9,74.09,45.61,77.88,52.68
+85,Gardasil,Human Papillomavirus (Quadrivalent),1,10,48,/prequal/vaccines/p/gardasiltm,19.88,-16.19,44.37,10.19,57.32,26.76,65.33,38.13,70.77,46.43
+87,GC FLU Multi inj.,"Influenza, seasonal (Trivalent)",10,10,120,/prequal/vaccines/p/gc-flu-multi-inj,20.01,-16.21,44.58,10.25,57.57,26.88,65.61,38.29,71.07,46.61
+88,GC FLU Quadrivalent inj.,"Influenza, seasonal (Quadrivalent)",1,1,3000,/prequal/vaccines/p/gc-flu-quadrivalent-inj,44.67,0.13,61.68,22.88,70.68,37.18,76.25,47.0,80.04,54.16
+89,GC FLU Quadrivalent Multi inj.,"Influenza, seasonal (Quadrivalent)",10,10,300,/prequal/vaccines/p/gc-flu-quadrivalent-multi-inj,19.85,-16.34,44.51,10.16,57.55,26.83,65.62,38.27,71.11,46.61
+90,Green Flu-S,"Influenza, Pandemic (H1N1)",1,10,80,/prequal/vaccines/p/green-flu-s,19.99,-16.2,44.52,10.24,57.5,26.85,65.53,38.26,70.98,46.57
+91,Haemophilus influenzae type b Conjugate Vaccine,Haemophilus influenzae type b,1,50,24,/prequal/vaccines/p/haemophilus-influenzae-type-b-conjugate-vaccine,39.74,-3.11,58.23,20.36,68.0,35.11,74.05,45.23,78.16,52.62
+92,Havrix 1440 Adult,"Hepatitis A (Human Diploid Cell), Inactivated (Adult)",1,100,24,/prequal/vaccines/p/havrix-1440-adult,42.25,-1.47,60.0,21.64,69.39,36.17,75.2,46.14,79.15,53.42
+92,Havrix 1440 Adult,"Hepatitis A (Human Diploid Cell), Inactivated (Adult)",1,25,96,/prequal/vaccines/p/havrix-1440-adult,34.85,-6.38,54.88,17.85,65.48,33.08,72.03,43.54,76.49,51.17
+92,Havrix 1440 Adult,"Hepatitis A (Human Diploid Cell), Inactivated (Adult)",1,10,240,/prequal/vaccines/p/havrix-1440-adult,19.94,-16.28,44.56,10.21,57.59,26.86,65.65,38.29,71.12,46.63
+92,Havrix 1440 Adult,"Hepatitis A (Human Diploid Cell), Inactivated (Adult)",1,1,420,/prequal/vaccines/p/havrix-1440-adult,44.09,-0.1,61.1,22.61,70.08,36.87,75.64,46.65,79.42,53.79
+93,Havrix 720 Junior,"Hepatitis A (Human Diploid Cell), Inactivated (Paediatric)",1,100,24,/prequal/vaccines/p/havrix-720-junior,42.25,-1.47,60.0,21.64,69.39,36.17,75.2,46.14,79.15,53.42
+93,Havrix 720 Junior,"Hepatitis A (Human Diploid Cell), Inactivated (Paediatric)",1,25,96,/prequal/vaccines/p/havrix-720-junior,34.85,-6.38,54.88,17.85,65.48,33.08,72.03,43.54,76.49,51.17
+93,Havrix 720 Junior,"Hepatitis A (Human Diploid Cell), Inactivated (Paediatric)",1,10,240,/prequal/vaccines/p/havrix-720-junior,19.94,-16.28,44.56,10.21,57.59,26.86,65.65,38.29,71.12,46.63
+93,Havrix 720 Junior,"Hepatitis A (Human Diploid Cell), Inactivated (Paediatric)",1,1,420,/prequal/vaccines/p/havrix-720-junior,44.09,-0.1,61.1,22.61,70.08,36.87,75.64,46.65,79.42,53.79
+94,HEALIVE,"Hepatitis A (Human Diploid Cell), Inactivated (Adult)",1,1,400,/prequal/vaccines/p/healive,44.08,-0.11,61.08,22.61,70.06,36.87,75.62,46.65,79.4,53.78
+94,HEALIVE,"Hepatitis A (Human Diploid Cell), Inactivated (Adult)",1,50,30,/prequal/vaccines/p/healive,39.74,-3.11,58.24,20.35,68.02,35.1,74.08,45.23,78.19,52.62
+95,HEALIVE,"Hepatitis A (Human Diploid Cell), Inactivated (Paediatric)",1,1,400,/prequal/vaccines/p/healive-0,44.08,-0.11,61.08,22.61,70.06,36.87,75.62,46.65,79.4,53.78
+95,HEALIVE,"Hepatitis A (Human Diploid Cell), Inactivated (Paediatric)",1,50,30,/prequal/vaccines/p/healive-0,39.74,-3.11,58.24,20.35,68.02,35.1,74.08,45.23,78.19,52.62
+98,Hepatitis B Vaccine (rDNA) (Adult),Hepatitis B,10,25,24,/prequal/vaccines/p/hepatitis-b-vaccine-rdna-adult,34.73,-6.38,54.69,17.8,65.24,32.99,71.76,43.42,76.2,51.01
+99,Hepatitis B Vaccine (rDNA) (Adult),Hepatitis B,1,50,24,/prequal/vaccines/p/hepatitis-b-vaccine-rdna-adult-0,39.74,-3.11,58.23,20.36,68.0,35.11,74.05,45.23,78.16,52.62
+99,Hepatitis B Vaccine (rDNA) (Adult),Hepatitis B,1,50,36,/prequal/vaccines/p/hepatitis-b-vaccine-rdna-adult-0,39.77,-3.11,58.27,20.37,68.06,35.13,74.11,45.26,78.23,52.65
+100,Hepatitis B Vaccine (rDNA) (Paediatric),Hepatitis B,10,50,24,/prequal/vaccines/p/hepatitis-b-vaccine-rdna-paediatric,39.74,-3.11,58.23,20.36,68.0,35.11,74.05,45.23,78.16,52.62
+101,Hepatitis B Vaccine (rDNA) (Paedriatic),Hepatitis B,1,50,24,/prequal/vaccines/p/hepatitis-b-vaccine-rdna-paedriatic,39.74,-3.11,58.23,20.36,68.0,35.11,74.05,45.23,78.16,52.62
+101,Hepatitis B Vaccine (rDNA) (Paedriatic),Hepatitis B,1,50,36,/prequal/vaccines/p/hepatitis-b-vaccine-rdna-paedriatic,39.77,-3.11,58.27,20.37,68.06,35.13,74.11,45.26,78.23,52.65
+102,HEXASIIL,Diphtheria-Tetanus-Pertussis (whole cell)-Hepatitis B-Haemophilus influenzae type b-Polio (Inactivated),1,50,36,/prequal/vaccines/p/hexasiil,39.77,-3.11,58.27,20.37,68.06,35.13,74.11,45.26,78.23,52.65
+103,HEXASIIL,Diphtheria-Tetanus-Pertussis (whole cell)-Hepatitis B-Haemophilus influenzae type b-Polio (Inactivated),10,50,24,/prequal/vaccines/p/hexasiil-0,39.74,-3.11,58.23,20.36,68.0,35.11,74.05,45.23,78.16,52.62
+104,Hexaxim,Diphtheria-Tetanus-Pertussis (acellular)-Hepatitis B-Haemophilus influenzae type b-Polio (Inactivated),1,10,384,/prequal/vaccines/p/hexaxim,19.85,-16.34,44.52,10.17,57.56,26.83,65.64,38.27,71.12,46.62
+105,IL-YANG FLU Vaccine INJ.,"Influenza, seasonal (Trivalent)",1,10,245,/prequal/vaccines/p/il-yang-flu-vaccine-inj,19.92,-16.28,44.55,10.2,57.58,26.85,65.64,38.29,71.12,46.62
+106,IMOJEV MD,"Japanese Encephalitis Vaccine (live, attenuated)",4,10,20,/prequal/vaccines/p/imojev-md,19.64,-16.23,43.97,10.09,56.81,26.58,64.75,37.89,70.14,46.11
+108,Imvanex® (also approved under the name of JYNNEOS by the USFDA and IMVAMUNE by Health Canada),Smallpox and Mpox vaccine (Live Modified Vaccinia Virus Ankara),1,10,48,/prequal/vaccines/p/imvanexr,19.88,-16.19,44.37,10.19,57.32,26.76,65.33,38.13,70.77,46.43
+108,Imvanex® (also approved under the name of JYNNEOS by the USFDA and IMVAMUNE by Health Canada),Smallpox and Mpox vaccine (Live Modified Vaccinia Virus Ankara),1,20,70,/prequal/vaccines/p/imvanexr,32.34,-8.03,53.12,16.57,64.11,32.02,70.9,42.64,75.53,50.38
+109,Influenza A (H1N1) 2009 monovalent vaccine,"Influenza, Pandemic (H1N1)",1,10,100,/prequal/vaccines/p/influenza-h1n1-2009-monovalent-vaccine-0,19.99,-16.21,44.55,10.24,57.53,26.86,65.57,38.27,71.03,46.59
+110,Influenza A (H1N1) 2009 monovalent vaccine,"Influenza, Pandemic (H1N1)",10,1,100,/prequal/vaccines/p/influenza-h1n1-2009-monovalent-vaccine-1,41.62,-1.09,58.66,21.39,67.66,35.47,73.22,45.12,77.0,52.15
+111,Influenza A (H1N1) 2009 monovalent vaccine,"Influenza, Pandemic (H1N1)",1,10,20,/prequal/vaccines/p/influenza-h1n1-2009-monovalent-vaccine,19.64,-16.23,43.97,10.09,56.81,26.58,64.75,37.89,70.14,46.11
+112,"Influenza trivalent vaccine (split virion, inactivated)","Influenza, seasonal (Trivalent)",1,10,50,/prequal/vaccines/p/influenza-trivalent-vaccine-split-virion-inactivated-0,19.84,-16.21,44.35,10.17,57.31,26.74,65.32,38.12,70.77,46.42
+113,"influenza trivalent vaccine (split virion, inactivated)","Influenza, seasonal (Trivalent)",10,20,20,/prequal/vaccines/p/influenza-trivalent-vaccine-split-virion-inactivated,32.16,-8.04,52.83,16.49,63.76,31.89,70.52,42.46,75.11,50.15
+114,"Influenza Vaccine (Split Virion), Inactivated","Influenza, seasonal (Trivalent)",1,1,10,/prequal/vaccines/p/influenza-vaccine-split-virion-inactivated-0,20.27,-10.74,37.39,11.05,46.16,23.88,51.5,32.33,55.09,38.32
+115,None,"Influenza, seasonal (Trivalent)",10,10,100,/prequal/vaccines/p/influenza-seasonal-trivalent,19.99,-16.21,44.55,10.24,57.53,26.86,65.57,38.27,71.03,46.59
+116,Influvac® Tetra,"Influenza, seasonal (Quadrivalent)",1,1,90,/prequal/vaccines/p/influvacr-tetra,41.32,-1.22,58.36,21.25,67.35,35.31,72.91,44.95,76.68,51.96
+116,Influvac® Tetra,"Influenza, seasonal (Quadrivalent)",1,10,15,/prequal/vaccines/p/influvacr-tetra,18.85,-16.45,43.21,9.66,56.08,26.07,64.05,37.32,69.46,45.53
+118,Japanese Encephalitis Vaccine Live (SA14-14-2),"Japanese Encephalitis Vaccine (live, attenuated)",1,10,100,/prequal/vaccines/p/japanese-encephalitis-vaccine-live-sa14-14-2,19.99,-16.21,44.55,10.24,57.53,26.86,65.57,38.27,71.03,46.59
+119,Japanese Encephalitis Vaccine Live (SA14-14-2),"Japanese Encephalitis Vaccine (live, attenuated)",5,10,100,/prequal/vaccines/p/japanese-encephalitis-vaccine-live-sa14-14-2-0,19.99,-16.21,44.55,10.24,57.53,26.86,65.57,38.27,71.03,46.59
+120,JEEV® (3µg),Japanese Encephalitis Vaccine (Inactivated) (3µg Pediatric),1,48,24,/prequal/vaccines/p/jeevr-3mg,39.47,-3.27,58.03,20.21,67.85,34.97,73.92,45.11,78.05,52.5
+120,JEEV® (3µg),Japanese Encephalitis Vaccine (Inactivated) (3µg Pediatric),1,48,32,/prequal/vaccines/p/jeevr-3mg,39.52,-3.25,58.09,20.24,67.91,35.01,73.99,45.15,78.12,52.55
+121,JEEV® (3µg),Japanese Encephalitis Vaccine (Inactivated) (3µg Pediatric),5,48,32,/prequal/vaccines/p/jeevr-3mg-0,39.52,-3.25,58.09,20.24,67.91,35.01,73.99,45.15,78.12,52.55
+122,JEEV® (6µg),Japanese Encephalitis Vaccine (Inactivated) 6µg,1,48,24,/prequal/vaccines/p/jeevr-6mg,39.47,-3.27,58.03,20.21,67.85,34.97,73.92,45.11,78.05,52.5
+122,JEEV® (6µg),Japanese Encephalitis Vaccine (Inactivated) 6µg,1,48,32,/prequal/vaccines/p/jeevr-6mg,39.52,-3.25,58.09,20.24,67.91,35.01,73.99,45.15,78.12,52.55
+123,JEEV® (6µg),Japanese Encephalitis Vaccine (Inactivated) 6µg,5,48,32,/prequal/vaccines/p/jeevr-6mg-0,39.52,-3.25,58.09,20.24,67.91,35.01,73.99,45.15,78.12,52.55
+124,"Measles and Rubella Vaccine (Live) (Attenuated, Freeze Dried)",Measles and Rubella,1,50,30,/prequal/vaccines/p/measles-and-rubella-vaccine-live-attenuated-freeze-dried,39.74,-3.11,58.24,20.35,68.02,35.1,74.08,45.23,78.19,52.62
+125,"Measles and Rubella Vaccine (Live) (Attenuated, Freeze Dried)",Measles and Rubella,5,50,30,/prequal/vaccines/p/measles-and-rubella-vaccine-live-attenuated-freeze-dried-0,39.74,-3.11,58.24,20.35,68.02,35.1,74.08,45.23,78.19,52.62
+126,"Measles and Rubella Vaccine (Live) (Attenuated, Freeze Dried)",Measles and Rubella,10,50,24,/prequal/vaccines/p/measles-and-rubella-vaccine-live-attenuated-freeze-dried-1,39.74,-3.11,58.23,20.36,68.0,35.11,74.05,45.23,78.16,52.62
+127,"Measles and Rubella Vaccine, Live, Attenuated",Measles and Rubella,1,50,24,/prequal/vaccines/p/measles-and-rubella-vaccine-live-attenuated,39.74,-3.11,58.23,20.36,68.0,35.11,74.05,45.23,78.16,52.62
+128,"Measles and Rubella Vaccine, Live, Attenuated",Measles and Rubella,2,50,24,/prequal/vaccines/p/measles-and-rubella-vaccine-live-attenuated-0,39.74,-3.11,58.23,20.36,68.0,35.11,74.05,45.23,78.16,52.62
+129,"Measles and Rubella Vaccine, Live, Attenuated",Measles and Rubella,5,50,24,/prequal/vaccines/p/measles-and-rubella-vaccine-live-attenuated-1,39.74,-3.11,58.23,20.36,68.0,35.11,74.05,45.23,78.16,52.62
+130,"Measles and Rubella Vaccine, Live, Attenuated",Measles and Rubella,10,50,24,/prequal/vaccines/p/measles-and-rubella-vaccine-live-attenuated-2,39.74,-3.11,58.23,20.36,68.0,35.11,74.05,45.23,78.16,52.62
+132,Measles vaccine,Measles,10,10,130,/prequal/vaccines/p/measles-vaccine,19.83,-16.31,44.45,10.16,57.48,26.8,65.54,38.22,71.01,46.55
+133,Measles vaccine (Live),Measles,5,50,30,/prequal/vaccines/p/measles-vaccine-live,39.74,-3.11,58.24,20.35,68.02,35.1,74.08,45.23,78.19,52.62
+134,Measles vaccine (Live),Measles,10,50,24,/prequal/vaccines/p/measles-vaccine-live-0,39.74,-3.11,58.23,20.36,68.0,35.11,74.05,45.23,78.16,52.62
+135,"Measles Vaccine, Live, Attenuated",Measles,1,50,24,/prequal/vaccines/p/measles-vaccine-live-attenuated,39.74,-3.11,58.23,20.36,68.0,35.11,74.05,45.23,78.16,52.62
+136,"Measles Vaccine, Live, Attenuated",Measles,2,50,24,/prequal/vaccines/p/measles-vaccine-live-attenuated-0,39.74,-3.11,58.23,20.36,68.0,35.11,74.05,45.23,78.16,52.62
+137,"Measles Vaccine, Live, Attenuated",Measles,5,50,24,/prequal/vaccines/p/measles-vaccine-live-attenuated-1,39.74,-3.11,58.23,20.36,68.0,35.11,74.05,45.23,78.16,52.62
+138,"Measles Vaccine, Live, Attenuated",Measles,10,50,24,/prequal/vaccines/p/measles-vaccine-live-attenuated-2,39.74,-3.11,58.23,20.36,68.0,35.11,74.05,45.23,78.16,52.62
+139,"Measles, Mumps and Rubella Vaccine, Live, Attenuated","Measles, Mumps and Rubella",1,50,24,/prequal/vaccines/p/measles-mumps-and-rubella-vaccine-live-attenuated,39.74,-3.11,58.23,20.36,68.0,35.11,74.05,45.23,78.16,52.62
+140,"Measles, Mumps and Rubella Vaccine, Live, Attenuated","Measles, Mumps and Rubella",2,50,24,/prequal/vaccines/p/measles-mumps-and-rubella-vaccine-live-attenuated-0,39.74,-3.11,58.23,20.36,68.0,35.11,74.05,45.23,78.16,52.62
+141,"Measles, Mumps and Rubella Vaccine, Live, Attenuated","Measles, Mumps and Rubella",5,50,24,/prequal/vaccines/p/measles-mumps-and-rubella-vaccine-live-attenuated-1,39.74,-3.11,58.23,20.36,68.0,35.11,74.05,45.23,78.16,52.62
+142,"Measles, Mumps and Rubella Vaccine, Live, Attenuated","Measles, Mumps and Rubella",10,50,24,/prequal/vaccines/p/measles-mumps-and-rubella-vaccine-live-attenuated-2,39.74,-3.11,58.23,20.36,68.0,35.11,74.05,45.23,78.16,52.62
+144,MenFive™,Menigococcal ACYWX (Polysaccharide conjugate),1,50,6,/prequal/vaccines/p/menfivetm,39.15,-3.28,57.58,20.07,67.32,34.74,73.35,44.8,77.44,52.14
+145,MenFive™,Menigococcal ACYWX (Polysaccharide conjugate),5,50,6,/prequal/vaccines/p/menfivetm-0,39.15,-3.28,57.58,20.07,67.32,34.74,73.35,44.8,77.44,52.14
+146,Meningococcal A Conjugate MenAfriVac 5 micrograms,Meningococcal A Conjugate 5 µg,10,50,24,/prequal/vaccines/p/meningococcal-conjugate-5-micrograms-menafrivac-5mg,39.74,-3.11,58.23,20.36,68.0,35.11,74.05,45.23,78.16,52.62
+147,Meningococcal A Conjugate MenAfriVac,Meningococcal A Conjugate 10 µg,10,50,24,/prequal/vaccines/p/meningococcal-conjugate-menafrivac,39.74,-3.11,58.23,20.36,68.0,35.11,74.05,45.23,78.16,52.62
+149,Menveo (Liq),Meningococcal ACYW-135 (conjugate vaccine),1,10,72,/prequal/vaccines/p/menveo-liq,19.85,-16.24,44.41,10.17,57.4,26.77,65.43,38.17,70.9,46.48
+150,Menveo (Lyo),Meningococcal ACYW-135 (conjugate vaccine),1,10,72,/prequal/vaccines/p/menveo-lyo,19.85,-16.24,44.41,10.17,57.4,26.77,65.43,38.17,70.9,46.48
+151,Monovalent Oral Poliomyelitis Vaccine Type 1 (mOPV1),Polio Vaccine - Oral (OPV) Monovalent Type 1,20,50,48,/prequal/vaccines/p/monovalent-oral-poliomyelitis-vaccine-type-1-mopv1,39.79,-3.1,58.3,20.38,68.09,35.14,74.15,45.28,78.27,52.67
+151,Monovalent Oral Poliomyelitis Vaccine Type 1 (mOPV1),Polio Vaccine - Oral (OPV) Monovalent Type 1,20,50,30,/prequal/vaccines/p/monovalent-oral-poliomyelitis-vaccine-type-1-mopv1,39.74,-3.11,58.24,20.35,68.02,35.1,74.08,45.23,78.19,52.62
+151,Monovalent Oral Poliomyelitis Vaccine Type 1 (mOPV1),Polio Vaccine - Oral (OPV) Monovalent Type 1,20,50,6,/prequal/vaccines/p/monovalent-oral-poliomyelitis-vaccine-type-1-mopv1,39.15,-3.28,57.58,20.07,67.32,34.74,73.35,44.8,77.44,52.14
+152,Monovalent Oral Poliomyelitis Vaccine Type 2,Polio Vaccine - Oral (OPV) Monovalent Type 2,20,50,48,/prequal/vaccines/p/monovalent-oral-poliomyelitis-vaccine-type-2,39.79,-3.1,58.3,20.38,68.09,35.14,74.15,45.28,78.27,52.67
+152,Monovalent Oral Poliomyelitis Vaccine Type 2,Polio Vaccine - Oral (OPV) Monovalent Type 2,20,50,54,/prequal/vaccines/p/monovalent-oral-poliomyelitis-vaccine-type-2,39.82,-3.09,58.32,20.39,68.11,35.16,74.17,45.3,78.28,52.69
+152,Monovalent Oral Poliomyelitis Vaccine Type 2,Polio Vaccine - Oral (OPV) Monovalent Type 2,20,50,30,/prequal/vaccines/p/monovalent-oral-poliomyelitis-vaccine-type-2,39.74,-3.11,58.24,20.35,68.02,35.1,74.08,45.23,78.19,52.62
+152,Monovalent Oral Poliomyelitis Vaccine Type 2,Polio Vaccine - Oral (OPV) Monovalent Type 2,20,50,28,/prequal/vaccines/p/monovalent-oral-poliomyelitis-vaccine-type-2,39.76,-3.1,58.25,20.37,68.03,35.12,74.08,45.25,78.19,52.63
+153,"Monovalent type 1 Oral Poliomyelitis vaccine, IP (mOPV1)",Polio Vaccine - Oral (OPV) Monovalent Type 1,20,50,24,/prequal/vaccines/p/monovalent-type-1-oral-poliomyelitis-vaccine-ip-mopv1,39.74,-3.11,58.23,20.36,68.0,35.11,74.05,45.23,78.16,52.62
+154,Mosquirix,Malaria,2,50,24,/prequal/vaccines/p/mosquirix,39.74,-3.11,58.23,20.36,68.0,35.11,74.05,45.23,78.16,52.62
+155,n/a,Yellow Fever,2,10,192,/prequal/vaccines/p/na,19.92,-16.27,44.54,10.2,57.56,26.84,65.62,38.27,71.09,46.6
+156,n/a,Yellow Fever,5,10,150,/prequal/vaccines/p/na-0,19.89,-16.28,44.51,10.19,57.52,26.83,65.58,38.25,71.06,46.58
+157,n/a,Yellow Fever,10,10,72,/prequal/vaccines/p/na-1,19.85,-16.24,44.41,10.17,57.4,26.77,65.43,38.17,70.9,46.48
+158,"Nasovac-S3 Influenza Vaccine (Human, Live Attenuated )(Liquid)","Influenza, seasonal (Trivalent)",1,50,6,/prequal/vaccines/p/nasovac-s-influenza-vaccine-live-attenuated-human,39.15,-3.28,57.58,20.07,67.32,34.74,73.35,44.8,77.44,52.14
+159,Nimenrix,Meningococcal ACYW-135 (conjugate vaccine),1,50,36,/prequal/vaccines/p/nimenrix,39.77,-3.11,58.27,20.37,68.06,35.13,74.11,45.26,78.23,52.65
+160,none,Diphtheria-Tetanus (reduced antigen content),10,10,210,/prequal/vaccines/p/none,19.9,-16.28,44.53,10.19,57.56,26.84,65.62,38.27,71.1,46.61
+161,None used on labelling for supply through UN agencies. Also marketed with labelled commercial name BE Td,Diphtheria-Tetanus (reduced antigen content),1,48,24,/prequal/vaccines/p/none-used-labelling-supply-through-un-agencies-also-marketed-labelled-commercial-name-be,39.47,-3.27,58.03,20.21,67.85,34.97,73.92,45.11,78.05,52.5
+161,None used on labelling for supply through UN agencies. Also marketed with labelled commercial name BE Td,Diphtheria-Tetanus (reduced antigen content),1,48,32,/prequal/vaccines/p/none-used-labelling-supply-through-un-agencies-also-marketed-labelled-commercial-name-be,39.52,-3.25,58.09,20.24,67.91,35.01,73.99,45.15,78.12,52.55
+162,None used on labelling for supply through UN agencies. Also marketed with labelled commercial name BE Td,Diphtheria-Tetanus (reduced antigen content),10,24,24,/prequal/vaccines/p/none-used-labelling-supply-through-un-agencies-also-marketed-labelled-commercial-name-8,34.16,-6.7,54.27,17.49,64.91,32.71,71.49,43.16,75.96,50.78
+162,None used on labelling for supply through UN agencies. Also marketed with labelled commercial name BE Td,Diphtheria-Tetanus (reduced antigen content),10,24,32,/prequal/vaccines/p/none-used-labelling-supply-through-un-agencies-also-marketed-labelled-commercial-name-8,34.27,-6.68,54.39,17.55,65.03,32.78,71.61,43.24,76.09,50.87
+163,None used on labelling for supply through UN agencies. Also marketed with labelled commercial name BE Td,Diphtheria-Tetanus (reduced antigen content),20,24,24,/prequal/vaccines/p/none-used-labelling-supply-through-un-agencies-also-marketed-labelled-commercial-name-11,34.16,-6.7,54.27,17.49,64.91,32.71,71.49,43.16,75.96,50.78
+164,None used on labelling for supply through UN agencies. Also marketed with labelled commercial name BEtt.,Tetanus Toxoid,1,48,24,/prequal/vaccines/p/none-used-labelling-supply-through-un-agencies-also-marketed-labelled-commercial-name-2,39.47,-3.27,58.03,20.21,67.85,34.97,73.92,45.11,78.05,52.5
+164,None used on labelling for supply through UN agencies. Also marketed with labelled commercial name BEtt.,Tetanus Toxoid,1,48,32,/prequal/vaccines/p/none-used-labelling-supply-through-un-agencies-also-marketed-labelled-commercial-name-2,39.52,-3.25,58.09,20.24,67.91,35.01,73.99,45.15,78.12,52.55
+165,None used on labelling for supply through UN agencies. Also marketed with labelled commercial name BEtt.,Tetanus Toxoid,10,24,32,/prequal/vaccines/p/none-used-labelling-supply-through-un-agencies-also-marketed-labelled-commercial-name-3,34.27,-6.68,54.39,17.55,65.03,32.78,71.61,43.24,76.09,50.87
+166,None used on labelling for supply through UN agencies. Also marketed with labelled commercial name BEtt.,Tetanus Toxoid,20,20,18,/prequal/vaccines/p/none-used-labelling-supply-through-un-agencies-also-marketed-labelled-commercial-name,31.87,-8.14,52.59,16.33,63.54,31.7,70.32,42.26,74.93,49.96
+166,None used on labelling for supply through UN agencies. Also marketed with labelled commercial name BEtt.,Tetanus Toxoid,20,24,24,/prequal/vaccines/p/none-used-labelling-supply-through-un-agencies-also-marketed-labelled-commercial-name,34.16,-6.7,54.27,17.49,64.91,32.71,71.49,43.16,75.96,50.78
+167,None used on labelling for supply through UN agencies. Also marketed with labelled commercial name ComBE Five (Liquid).,Diphtheria-Tetanus-Pertussis (whole cell)-Hepatitis B-Haemophilus influenzae type b,1,48,24,/prequal/vaccines/p/none-used-labelling-supply-through-un-agencies-also-marketed-labelled-commercial-name-4,39.47,-3.27,58.03,20.21,67.85,34.97,73.92,45.11,78.05,52.5
+167,None used on labelling for supply through UN agencies. Also marketed with labelled commercial name ComBE Five (Liquid).,Diphtheria-Tetanus-Pertussis (whole cell)-Hepatitis B-Haemophilus influenzae type b,1,48,32,/prequal/vaccines/p/none-used-labelling-supply-through-un-agencies-also-marketed-labelled-commercial-name-4,39.52,-3.25,58.09,20.24,67.91,35.01,73.99,45.15,78.12,52.55
+168,None used on labelling for supply through UN agencies. Also marketed with labelled commercial name ComBE Five (Liquid).,Diphtheria-Tetanus-Pertussis (whole cell)-Hepatitis B-Haemophilus influenzae type b,2,48,24,/prequal/vaccines/p/none-used-labelling-supply-through-un-agencies-also-marketed-labelled-commercial-name-10,39.47,-3.27,58.03,20.21,67.85,34.97,73.92,45.11,78.05,52.5
+168,None used on labelling for supply through UN agencies. Also marketed with labelled commercial name ComBE Five (Liquid).,Diphtheria-Tetanus-Pertussis (whole cell)-Hepatitis B-Haemophilus influenzae type b,2,48,32,/prequal/vaccines/p/none-used-labelling-supply-through-un-agencies-also-marketed-labelled-commercial-name-10,39.52,-3.25,58.09,20.24,67.91,35.01,73.99,45.15,78.12,52.55
+169,None used on labelling for supply through UN agencies. Also marketed with labelled commercial name ComBE Five (Liquid).,Diphtheria-Tetanus-Pertussis (whole cell)-Hepatitis B-Haemophilus influenzae type b,5,48,24,/prequal/vaccines/p/none-used-labelling-supply-through-un-agencies-also-marketed-labelled-commercial-name-9,39.47,-3.27,58.03,20.21,67.85,34.97,73.92,45.11,78.05,52.5
+169,None used on labelling for supply through UN agencies. Also marketed with labelled commercial name ComBE Five (Liquid).,Diphtheria-Tetanus-Pertussis (whole cell)-Hepatitis B-Haemophilus influenzae type b,5,48,32,/prequal/vaccines/p/none-used-labelling-supply-through-un-agencies-also-marketed-labelled-commercial-name-9,39.52,-3.25,58.09,20.24,67.91,35.01,73.99,45.15,78.12,52.55
+170,None used on labelling for supply through UN agencies. Also marketed with labelled commercial name ComBE Five (Liquid).,Diphtheria-Tetanus-Pertussis (whole cell)-Hepatitis B-Haemophilus influenzae type b,10,24,24,/prequal/vaccines/p/none-used-labelling-supply-through-un-agencies-also-marketed-labelled-commercial-name-5,34.16,-6.7,54.27,17.49,64.91,32.71,71.49,43.16,75.96,50.78
+170,None used on labelling for supply through UN agencies. Also marketed with labelled commercial name ComBE Five (Liquid).,Diphtheria-Tetanus-Pertussis (whole cell)-Hepatitis B-Haemophilus influenzae type b,10,24,32,/prequal/vaccines/p/none-used-labelling-supply-through-un-agencies-also-marketed-labelled-commercial-name-5,34.27,-6.68,54.39,17.55,65.03,32.78,71.61,43.24,76.09,50.87
+173,None used on labelling for supply through UN agencies. Also marketed with labelled commercial name TRIPVAC,Diphtheria-Tetanus-Pertussis (whole cell),1,48,24,/prequal/vaccines/p/none-used-labelling-supply-through-un-agencies-also-marketed-labelled-commercial-name-6,39.47,-3.27,58.03,20.21,67.85,34.97,73.92,45.11,78.05,52.5
+173,None used on labelling for supply through UN agencies. Also marketed with labelled commercial name TRIPVAC,Diphtheria-Tetanus-Pertussis (whole cell),1,48,32,/prequal/vaccines/p/none-used-labelling-supply-through-un-agencies-also-marketed-labelled-commercial-name-6,39.52,-3.25,58.09,20.24,67.91,35.01,73.99,45.15,78.12,52.55
+174,None used on labelling for supply through UN agencies. Also marketed with labelled commercial name TRIPVAC,Diphtheria-Tetanus-Pertussis (whole cell),10,24,32,/prequal/vaccines/p/none-used-labelling-supply-through-un-agencies-also-marketed-labelled-commercial-name-7,34.27,-6.68,54.39,17.55,65.03,32.78,71.61,43.24,76.09,50.87
+176,Pandemic Live Attenuated Vaccine,"Influenza, Pandemic (H5N1)",1,10,16,/prequal/vaccines/p/pandemic-live-attenuated-vaccine,18.91,-16.43,43.28,9.69,56.17,26.11,64.14,37.37,69.56,45.59
+177,Panenza,"Influenza, Pandemic (H1N1)",10,10,20,/prequal/vaccines/p/panenza,19.64,-16.23,43.97,10.09,56.81,26.58,64.75,37.89,70.14,46.11
+178,Panvax,"Influenza, Pandemic (H1N1)",10,10,78,/prequal/vaccines/p/panvax,19.99,-16.2,44.53,10.25,57.5,26.86,65.53,38.26,70.98,46.57
+179,Pentabio,Diphtheria-Tetanus-Pertussis (whole cell)-Hepatitis B-Haemophilus influenzae type b,5,10,120,/prequal/vaccines/p/pentabio,20.01,-16.21,44.58,10.25,57.57,26.88,65.61,38.29,71.07,46.61
+180,Pentabio,Diphtheria-Tetanus-Pertussis (whole cell)-Hepatitis B-Haemophilus influenzae type b,10,10,120,/prequal/vaccines/p/pentabio-0,20.01,-16.21,44.58,10.25,57.57,26.88,65.61,38.29,71.07,46.61
+181,Picovax,Polio Vaccine - Inactivated (IPV),5,10,1380,/prequal/vaccines/p/picovax,19.62,-16.51,44.37,10.05,57.47,26.74,65.57,38.21,71.08,46.57
+182,PNEUBEVAX 14®,Pneumococcal (conjugate),1,48,32,/prequal/vaccines/p/pneubevax-14r-0,39.52,-3.25,58.09,20.24,67.91,35.01,73.99,45.15,78.12,52.55
+183,PNEUMOSIL®,Pneumococcal (conjugate),1,50,36,/prequal/vaccines/p/pneumosilr,39.77,-3.11,58.27,20.37,68.06,35.13,74.11,45.26,78.23,52.65
+183,PNEUMOSIL®,Pneumococcal (conjugate),1,50,24,/prequal/vaccines/p/pneumosilr,39.74,-3.11,58.23,20.36,68.0,35.11,74.05,45.23,78.16,52.62
+184,PNEUMOSIL®,Pneumococcal (conjugate),5,50,24,/prequal/vaccines/p/pneumosilr-0,39.74,-3.11,58.23,20.36,68.0,35.11,74.05,45.23,78.16,52.62
+186,Polio Sabin Mono T1,Polio Vaccine - Oral (OPV) Monovalent Type 1,10,100,16,/prequal/vaccines/p/polio-sabin-mono-t1,42.22,-1.48,59.96,21.63,69.34,36.15,75.15,46.12,79.1,53.39
+187,Polio Sabin Mono T1,Polio Vaccine - Oral (OPV) Monovalent Type 1,20,100,16,/prequal/vaccines/p/polio-sabin-mono-t1-0,42.22,-1.48,59.96,21.63,69.34,36.15,75.15,46.12,79.1,53.39
+188,Polio Sabin Mono Three (oral),Polio Vaccine - Oral (OPV) Monovalent Type 3,10,100,16,/prequal/vaccines/p/polio-sabin-mono-three-oral,42.22,-1.48,59.96,21.63,69.34,36.15,75.15,46.12,79.1,53.39
+189,Polio Sabin Mono Three (oral),Polio Vaccine - Oral (OPV) Monovalent Type 3,20,100,16,/prequal/vaccines/p/polio-sabin-mono-three-oral-0,42.22,-1.48,59.96,21.63,69.34,36.15,75.15,46.12,79.1,53.39
+190,Polio Sabin Mono Two (oral),Polio Vaccine - Oral (OPV) Monovalent Type 2,10,100,16,/prequal/vaccines/p/polio-sabin-mono-two-oral-0,42.22,-1.48,59.96,21.63,69.34,36.15,75.15,46.12,79.1,53.39
+191,Polio Sabin Mono Two (oral),Polio Vaccine - Oral (OPV) Monovalent Type 2,20,100,16,/prequal/vaccines/p/polio-sabin-mono-two-oral,42.22,-1.48,59.96,21.63,69.34,36.15,75.15,46.12,79.1,53.39
+192,Polio Sabin One and Three,Polio Vaccine - Oral (OPV) Bivalent Types 1 and 3,10,100,16,/prequal/vaccines/p/polio-sabin-one-and-three,42.22,-1.48,59.96,21.63,69.34,36.15,75.15,46.12,79.1,53.39
+193,Polio Sabin One and Three,Polio Vaccine - Oral (OPV) Bivalent Types 1 and 3,20,100,16,/prequal/vaccines/p/polio-sabin-one-and-three-0,42.22,-1.48,59.96,21.63,69.34,36.15,75.15,46.12,79.1,53.39
+194,Poliomyelitis vaccine,Polio Vaccine - Inactivated (IPV),1,360,3,/prequal/vaccines/p/poliomyelitis-vaccine,43.88,-0.34,61.08,22.48,70.18,36.82,75.8,46.67,79.63,53.85
+195,Polio Vaccine - Novel Oral (nOPV) Type 2,Polio Vaccine - Novel Oral (nOPV) Type 2,50,10,147,/prequal/vaccines/p/poliomyelitis-vaccine-novel-oral-nopv-type-2,19.9,-16.28,44.51,10.19,57.53,26.83,65.58,38.25,71.06,46.59
+196,Poliomyelitis Vaccine - Novel Oral (nOPV) Type 2 (Biological E. bulk),Polio Vaccine - Novel Oral (nOPV) Type 2,20,10,72,/prequal/vaccines/p/poliomyelitis-vaccine-novel-oral-nopv-type-2-biological-e-bulk-0,19.85,-16.24,44.41,10.17,57.4,26.77,65.43,38.17,70.9,46.48
+197,Poliomyelitis Vaccine - Novel Oral (nOPV) Type 2 (Biological E. bulk),Polio Vaccine - Novel Oral (nOPV) Type 2,50,10,72,/prequal/vaccines/p/poliomyelitis-vaccine-novel-oral-nopv-type-2-biological-e-bulk,19.85,-16.24,44.41,10.17,57.4,26.77,65.43,38.17,70.9,46.48
+198,Poliomyelitis Vaccine - Novel Oral (nOPV) Type 2 (PT Bio Farma bulk),Polio Vaccine - Novel Oral (nOPV) Type 2,50,10,72,/prequal/vaccines/p/poliomyelitis-vaccine-novel-oral-nopv-type-2-pt-bio-farma-bulk,19.85,-16.24,44.41,10.17,57.4,26.77,65.43,38.17,70.9,46.48
+199,Poliomyelitis Vaccine - Novel Oral (nOPV) Type 2 (PT BioFarma bulk),Polio Vaccine - Novel Oral (nOPV) Type 2,20,10,72,/prequal/vaccines/p/poliomyelitis-vaccine-novel-oral-nopv-type-2-pt-biofarma-bulk,19.85,-16.24,44.41,10.17,57.4,26.77,65.43,38.17,70.9,46.48
+200,Polio Vaccine - Novel Oral (nOPV) Type 2,Polio Vaccine - Novel Oral (nOPV) Type 2,20,10,147,/prequal/vaccines/p/poliomyelitis-vaccine-novel-oral-nopv-type-2fvp-p,19.9,-16.28,44.51,10.19,57.53,26.83,65.58,38.25,71.06,46.59
+201,Poliomyelitis Vaccine (Inactivated),Polio Vaccine - Inactivated (IPV),1,50,36,/prequal/vaccines/p/poliomyelitis-vaccine-inactivated-1,39.77,-3.11,58.27,20.37,68.06,35.13,74.11,45.26,78.23,52.65
+202,Poliomyelitis Vaccine (Inactivated),Polio Vaccine - Inactivated (IPV),2,50,36,/prequal/vaccines/p/poliomyelitis-vaccine-inactivated-0,39.77,-3.11,58.27,20.37,68.06,35.13,74.11,45.26,78.23,52.65
+203,Poliomyelitis Vaccine (Inactivated),Polio Vaccine - Inactivated (IPV),5,50,24,/prequal/vaccines/p/poliomyelitis-vaccine-inactivated,39.74,-3.11,58.23,20.36,68.0,35.11,74.05,45.23,78.16,52.62
+204,Poliomyelitis Vaccine (Inactivated),Polio Vaccine - Inactivated (IPV),10,25,24,/prequal/vaccines/p/poliomyelitis-vaccine-inactivated-2,34.73,-6.38,54.69,17.8,65.24,32.99,71.76,43.42,76.2,51.01
+205,"Poliomyelitis Vaccine (live, oral attenuated, human Diploid Cell), type 1 and 3",Polio Vaccine - Oral (OPV) Bivalent Types 1 and 3,20,3,200,/prequal/vaccines/p/poliomyelitis-vaccine-live-oral-attenuated-human-diploid-cell-type-1-and-3,-37.87,-54.62,4.47,-19.42,26.85,2.69,40.7,17.87,50.11,28.93
+206,Poliomyelitis Vaccine (Oral) Bivalent Type 1 and 3 (Bilthoven Biologicals B.V. Bulk),Polio Vaccine - Oral (OPV) Bivalent Types 1 and 3,10,50,18,/prequal/vaccines/p/poliomyelitis-vaccine-oral-bivalent-type-1-and-3-bilthoven-biologicals-bv-bulk-0,39.64,-3.14,58.12,20.3,67.9,35.04,73.95,45.16,78.07,52.54
+207,Poliomyelitis Vaccine (Oral) Bivalent Type 1 and 3 (Bilthoven Biologicals B.V. Bulk),Polio Vaccine - Oral (OPV) Bivalent Types 1 and 3,20,50,18,/prequal/vaccines/p/poliomyelitis-vaccine-oral-bivalent-type-1-and-3-bilthoven-biologicals-bv-bulk,39.64,-3.14,58.12,20.3,67.9,35.04,73.95,45.16,78.07,52.54
+208,"Poliomyelitis Vaccine (Oral), Bivalent types 1 and 3 (PT Bio Farma Bulk)",Polio Vaccine - Oral (OPV) Bivalent Types 1 and 3,10,50,18,/prequal/vaccines/p/poliomyelitis-vaccine-oral-bivalent-types-1-and-3-pt-bio-farma-bulk-0,39.64,-3.14,58.12,20.3,67.9,35.04,73.95,45.16,78.07,52.54
+209,"Poliomyelitis Vaccine (Oral), Bivalent types 1 and 3 (PT Bio Farma Bulk)",Polio Vaccine - Oral (OPV) Bivalent Types 1 and 3,20,50,18,/prequal/vaccines/p/poliomyelitis-vaccine-oral-bivalent-types-1-and-3-pt-bio-farma-bulk,39.64,-3.14,58.12,20.3,67.9,35.04,73.95,45.16,78.07,52.54
+210,"Poliomyelitis Vaccine (Vero Cell), Inactivated, Sabin Strains",Polio Vaccine - Inactivated Sabin (sIPV),1,3,200,/prequal/vaccines/p/poliomyelitis-vaccine-vero-cell-inactivated-sabin-strains,-37.87,-54.62,4.47,-19.42,26.85,2.69,40.7,17.87,50.11,28.93
+211,"Poliomyelitis Vaccine (Vero Cell), Inactivated, Sabin Strains",Polio Vaccine - Inactivated Sabin (sIPV),1,1,400,/prequal/vaccines/p/poliomyelitis-vaccine-vero-cell-inactivated-sabin-strains-0,44.08,-0.11,61.08,22.61,70.06,36.87,75.62,46.65,79.4,53.78
+211,"Poliomyelitis Vaccine (Vero Cell), Inactivated, Sabin Strains",Polio Vaccine - Inactivated Sabin (sIPV),1,50,30,/prequal/vaccines/p/poliomyelitis-vaccine-vero-cell-inactivated-sabin-strains-0,39.74,-3.11,58.24,20.35,68.02,35.1,74.08,45.23,78.19,52.62
+212,"Poliomyelitis Vaccine (Vero Cell), Inactivated, Sabin Strains",Polio Vaccine - Inactivated Sabin (sIPV),5,1,400,/prequal/vaccines/p/poliomyelitis-vaccine-vero-cell-inactivated-sabin-strains-1,44.08,-0.11,61.08,22.61,70.06,36.87,75.62,46.65,79.4,53.78
+212,"Poliomyelitis Vaccine (Vero Cell), Inactivated, Sabin Strains",Polio Vaccine - Inactivated Sabin (sIPV),5,40,24,/prequal/vaccines/p/poliomyelitis-vaccine-vero-cell-inactivated-sabin-strains-1,38.41,-3.95,57.28,19.67,67.26,34.52,73.44,44.72,77.64,52.16
+213,"Poliomyelitis Vaccine (Vero Cell), Inactivated, Sabin Strains",Polio Vaccine - Inactivated Sabin (sIPV),5,1,400,/prequal/vaccines/p/poliomyelitis-vaccine-vero-cell-inactivated-sabin-strains-2,44.08,-0.11,61.08,22.61,70.06,36.87,75.62,46.65,79.4,53.78
+213,"Poliomyelitis Vaccine (Vero Cell), Inactivated, Sabin Strains",Polio Vaccine - Inactivated Sabin (sIPV),5,3,200,/prequal/vaccines/p/poliomyelitis-vaccine-vero-cell-inactivated-sabin-strains-2,-37.87,-54.62,4.47,-19.42,26.85,2.69,40.7,17.87,50.11,28.93
+213,"Poliomyelitis Vaccine (Vero Cell), Inactivated, Sabin Strains",Polio Vaccine - Inactivated Sabin (sIPV),5,10,100,/prequal/vaccines/p/poliomyelitis-vaccine-vero-cell-inactivated-sabin-strains-2,19.99,-16.21,44.55,10.24,57.53,26.86,65.57,38.27,71.03,46.59
+214,Poliomyelitis vaccine multidose,Polio Vaccine - Inactivated (IPV),5,280,4,/prequal/vaccines/p/poliomyelitis-vaccine-multidose,43.68,-0.47,60.94,22.37,70.07,36.73,75.72,46.6,79.56,53.79
+215,Poliomyelitis vaccine multidose,Polio Vaccine - Inactivated (IPV),10,150,3,/prequal/vaccines/p/poliomyelitis-vaccine-mutidose,42.67,-1.05,60.13,21.88,69.35,36.27,75.06,46.15,78.94,53.36
+218,Prevenar 13 Multidose Vial,Pneumococcal (conjugate),4,50,36,/prequal/vaccines/p/prevenar-13-multidose-vial,39.77,-3.11,58.27,20.37,68.06,35.13,74.11,45.26,78.23,52.65
+218,Prevenar 13 Multidose Vial,Pneumococcal (conjugate),4,25,72,/prequal/vaccines/p/prevenar-13-multidose-vial,34.83,-6.39,54.85,17.84,65.44,33.07,72.0,43.52,76.45,51.15
+219,Priorix,"Measles, Mumps and Rubella",1,100,24,/prequal/vaccines/p/priorix,42.25,-1.47,60.0,21.64,69.39,36.17,75.2,46.14,79.15,53.42
+220,Priorix,"Measles, Mumps and Rubella",2,100,24,/prequal/vaccines/p/priorix-0,42.25,-1.47,60.0,21.64,69.39,36.17,75.2,46.14,79.15,53.42
+221,Qdenga,"Dengue Tetravalent (live, attenuated)",1,10,54,/prequal/vaccines/p/qdengar,19.84,-16.21,44.35,10.16,57.32,26.74,65.34,38.12,70.79,46.42
+222,Quimi-Hib,Haemophilus influenzae type b,1,25,36,/prequal/vaccines/p/quimi-hib,34.72,-6.4,54.73,17.79,65.3,32.99,71.85,43.43,76.3,51.04
+223,CYVAC,Malaria,1,50,6,/prequal/vaccines/p/r21-malaria,39.15,-3.28,57.58,20.07,67.32,34.74,73.35,44.8,77.44,52.14
+224,Rabies Vaccine Inactivated (Freeze Dried)(RABIVAX-S),Rabies,1,50,24,/prequal/vaccines/p/rabies-vaccine-inactivated-freeze-driedrabivax-s,39.74,-3.11,58.23,20.36,68.0,35.11,74.05,45.23,78.16,52.62
+225,rHA M-M-R II,"Measles, Mumps and Rubella",1,10,160,/prequal/vaccines/p/rha-m-m-r-ii,19.95,-16.26,44.55,10.22,57.56,26.86,65.62,38.28,71.09,46.62
+226,Rotarix,Rotavirus,1,1,220,/prequal/vaccines/p/rotarix,43.48,-0.35,60.48,22.33,69.46,36.55,75.01,46.29,78.78,53.39
+226,Rotarix,Rotavirus,1,10,68,/prequal/vaccines/p/rotarix,19.85,-16.25,44.41,10.17,57.39,26.78,65.42,38.17,70.88,46.49
+226,Rotarix,Rotavirus,1,50,30,/prequal/vaccines/p/rotarix,39.74,-3.11,58.24,20.35,68.02,35.1,74.08,45.23,78.19,52.62
+227,Rotarix,Rotavirus,5,10,48,/prequal/vaccines/p/rotarix-1,19.88,-16.19,44.37,10.19,57.32,26.76,65.33,38.13,70.77,46.43
+228,Rotarix,Rotavirus,1,1,200,/prequal/vaccines/p/rotarix-0,43.4,-0.39,60.38,22.3,69.36,36.51,74.9,46.25,78.67,53.34
+228,Rotarix,Rotavirus,1,10,30,/prequal/vaccines/p/rotarix-0,19.67,-16.23,44.11,10.09,57.02,26.61,65.01,37.95,70.45,46.22
+229,ROTASIIL,"Rotavirus (live, attenuated)",1,50,24,/prequal/vaccines/p/rotasiil,39.74,-3.11,58.23,20.36,68.0,35.11,74.05,45.23,78.16,52.62
+230,ROTASIIL,"Rotavirus (live, attenuated)",2,50,24,/prequal/vaccines/p/rotasiil-0,39.74,-3.11,58.23,20.36,68.0,35.11,74.05,45.23,78.16,52.62
+231,ROTASIIL-Liquid,"Rotavirus (live, attenuated)",1,50,12,/prequal/vaccines/p/rotasiil-liquid-1,39.6,-3.14,58.06,20.3,67.81,35.03,73.85,45.13,77.95,52.5
+233,ROTASIIL-Liquid,"Rotavirus (live, attenuated)",1,50,40,/prequal/vaccines/p/rotasiil-liquid,39.78,-3.1,58.28,20.38,68.07,35.13,74.13,45.27,78.24,52.66
+234,ROTASIIL®Thermo,"Rotavirus (live, attenuated)",1,50,24,/prequal/vaccines/p/rotasiilrthermo,39.74,-3.11,58.23,20.36,68.0,35.11,74.05,45.23,78.16,52.62
+235,ROTASIIL®Thermo,"Rotavirus (live, attenuated)",2,50,24,/prequal/vaccines/p/rotasiilrthermo-0,39.74,-3.11,58.23,20.36,68.0,35.11,74.05,45.23,78.16,52.62
+236,Rotateq,Rotavirus,1,10,20,/prequal/vaccines/p/rotateq,19.64,-16.23,43.97,10.09,56.81,26.58,64.75,37.89,70.14,46.11
+236,Rotateq,Rotavirus,1,25,18,/prequal/vaccines/p/rotateq,34.57,-6.43,54.52,17.72,65.07,32.89,71.59,43.3,76.03,50.89
+237,Rotavac,"Rotavirus (live, attenuated)",5,25,32,/prequal/vaccines/p/rotavac,34.79,-6.37,54.77,17.83,65.33,33.03,71.86,43.46,76.3,51.07
+238,Rotavac,"Rotavirus (live, attenuated)",10,30,12,/prequal/vaccines/p/rotavac-0,35.96,-5.42,55.42,18.42,65.71,33.41,72.07,43.7,76.4,51.2
+239,ROTAVAC 5D®,"Rotavirus (live, attenuated)",1,36,32,/prequal/vaccines/p/rotavac-5dr,37.77,-4.39,56.85,19.34,66.95,34.27,73.2,44.51,77.44,51.99
+240,ROTAVAC 5D®,"Rotavirus (live, attenuated)",5,25,32,/prequal/vaccines/p/rotavac-5dr-0,34.79,-6.37,54.77,17.83,65.33,33.03,71.86,43.46,76.3,51.07
+241,"Rubella Vaccine, Live, Attenuated",Rubella,1,50,24,/prequal/vaccines/p/rubella-vaccine-live-attenuated,39.74,-3.11,58.23,20.36,68.0,35.11,74.05,45.23,78.16,52.62
+242,"Rubella Vaccine, Live, Attenuated",Rubella,2,50,24,/prequal/vaccines/p/rubella-vaccine-live-attenuated-0,39.74,-3.11,58.23,20.36,68.0,35.11,74.05,45.23,78.16,52.62
+243,"Rubella Vaccine, Live, Attenuated",Rubella,5,50,24,/prequal/vaccines/p/rubella-vaccine-live-attenuated-1,39.74,-3.11,58.23,20.36,68.0,35.11,74.05,45.23,78.16,52.62
+244,"Rubella Vaccine, Live, Attenuated",Rubella,10,50,24,/prequal/vaccines/p/rubella-vaccine-live-attenuated-2,39.74,-3.11,58.23,20.36,68.0,35.11,74.05,45.23,78.16,52.62
+245,Serinflu,"Influenza, seasonal (Trivalent)",1,1,90,/prequal/vaccines/p/serinflu,41.32,-1.22,58.36,21.25,67.35,35.31,72.91,44.95,76.68,51.96
+245,Serinflu,"Influenza, seasonal (Trivalent)",1,10,15,/prequal/vaccines/p/serinflu,18.85,-16.45,43.21,9.66,56.08,26.07,64.05,37.32,69.46,45.53
+247,ShanIPV™,Polio Vaccine - Inactivated (IPV),5,30,24,/prequal/vaccines/p/shanipvtm,36.32,-5.32,55.8,18.6,66.11,33.64,72.48,43.96,76.82,51.49
+249,SinSaVac™,Yellow Fever,10,10,84,/prequal/vaccines/p/sinsavactm,19.96,-16.21,44.51,10.23,57.49,26.84,65.52,38.24,70.98,46.56
+250,SKYCellflu Quadrivalent inj.,"Influenza, seasonal (Quadrivalent)",1,10,160,/prequal/vaccines/p/skycellflu-quadrivalent-inj,19.95,-16.26,44.55,10.22,57.56,26.86,65.62,38.28,71.09,46.62
+251,SKYCellflu Quadrivalent Multi inj.,"Influenza, seasonal (Quadrivalent)",10,10,77,/prequal/vaccines/p/skycellflu-quadrivalent-multi-inj,20.0,-16.2,44.53,10.25,57.5,26.86,65.53,38.26,70.98,46.57
+252,SKYCellflu® inj.,"Influenza, seasonal (Trivalent)",1,10,160,/prequal/vaccines/p/skycellflur-inj,19.95,-16.26,44.55,10.22,57.56,26.86,65.62,38.28,71.09,46.62
+253,SKYCellflu® Multi inj.,"Influenza, seasonal (Trivalent)",10,10,77,/prequal/vaccines/p/skycellflur-multi-inj,20.0,-16.2,44.53,10.25,57.5,26.86,65.53,38.26,70.98,46.57
+254,SKYTyphoid Multi Inj.,Typhoid (Conjugate),5,10,160,/prequal/vaccines/p/skytyphoid-multi-inj,19.95,-16.26,44.55,10.22,57.56,26.86,65.62,38.28,71.09,46.62
+255,SKYVaricella Inj.,Varicella,1,5,170,/prequal/vaccines/p/skyvaricella-inj,-4.88,-32.7,27.33,-2.5,44.36,16.48,54.89,29.5,62.05,39.0
+260,Synflorix,Pneumococcal (conjugate),1,100,24,/prequal/vaccines/p/synflorix,42.25,-1.47,60.0,21.64,69.39,36.17,75.2,46.14,79.15,53.42
+261,Synflorix,Pneumococcal (conjugate),2,100,24,/prequal/vaccines/p/synflorix-0,42.25,-1.47,60.0,21.64,69.39,36.17,75.2,46.14,79.15,53.42
+262,Synflorix,Pneumococcal (conjugate),4,100,12,/prequal/vaccines/p/synflorix-1,42.18,-1.49,59.92,21.61,69.29,36.13,75.1,46.09,79.04,53.36
+263,Tetadif,Diphtheria-Tetanus (reduced antigen content),10,10,192,/prequal/vaccines/p/tetadif,19.92,-16.27,44.54,10.2,57.56,26.84,65.62,38.27,71.09,46.6
+264,Tetadif,Diphtheria-Tetanus (reduced antigen content),20,10,192,/prequal/vaccines/p/tetadif-0,19.92,-16.27,44.54,10.2,57.56,26.84,65.62,38.27,71.09,46.6
+265,Tetanus Toxoid Vaccine Adsorbed,Tetanus Toxoid,10,50,24,/prequal/vaccines/p/tetanus-toxoid-vaccine-adsorbed-0,39.74,-3.11,58.23,20.36,68.0,35.11,74.05,45.23,78.16,52.62
+266,Tetanus Toxoid Vaccine Adsorbed,Tetanus Toxoid,20,25,24,/prequal/vaccines/p/tetanus-toxoid-vaccine-adsorbed-1,34.73,-6.38,54.69,17.8,65.24,32.99,71.76,43.42,76.2,51.01
+267,Tetanus Toxoid Vaccine Adsorbed,Tetanus Toxoid,1,50,36,/prequal/vaccines/p/tetanus-toxoid-vaccine-adsorbed,39.77,-3.11,58.27,20.37,68.06,35.13,74.11,45.26,78.23,52.65
+268,Tetatox,Tetanus Toxoid,10,10,192,/prequal/vaccines/p/tetatox,19.92,-16.27,44.54,10.2,57.56,26.84,65.62,38.27,71.09,46.6
+269,Tetatox,Tetanus Toxoid,20,10,192,/prequal/vaccines/p/tetatox-0,19.92,-16.27,44.54,10.2,57.56,26.84,65.62,38.27,71.09,46.6
+270,TT vaccine,Tetanus Toxoid,10,10,210,/prequal/vaccines/p/tt-vaccine,19.9,-16.28,44.53,10.19,57.56,26.84,65.62,38.27,71.1,46.61
+273,Typbar-TCV,Typhoid (Conjugate),1,36,32,/prequal/vaccines/p/typbar-tcv,37.77,-4.39,56.85,19.34,66.95,34.27,73.2,44.51,77.44,51.99
+274,Typbar-TCV,Typhoid (Conjugate),5,36,32,/prequal/vaccines/p/typbar-tcv-0,37.77,-4.39,56.85,19.34,66.95,34.27,73.2,44.51,77.44,51.99
+275,TYPHIBEV®,Typhoid (Conjugate),1,48,32,/prequal/vaccines/p/typhibevr,39.52,-3.25,58.09,20.24,67.91,35.01,73.99,45.15,78.12,52.55
+276,TYPHIBEV®,Typhoid (Conjugate),5,48,32,/prequal/vaccines/p/typhibevr-0,39.52,-3.25,58.09,20.24,67.91,35.01,73.99,45.15,78.12,52.55
+277,"Varicella Vaccine, Live",Varicella,1,1,200,/prequal/vaccines/p/varicella-vaccine-live,43.4,-0.39,60.38,22.3,69.36,36.51,74.9,46.25,78.67,53.34
+277,"Varicella Vaccine, Live",Varicella,1,40,30,/prequal/vaccines/p/varicella-vaccine-live,38.52,-3.92,57.38,19.73,67.36,34.6,73.53,44.8,77.72,52.24
+278,Varivax,Varicella,1,10,96,/prequal/vaccines/p/varivax,19.91,-16.22,44.48,10.2,57.48,26.81,65.52,38.21,70.98,46.53
+279,Vaxigrip,"Influenza, seasonal (Trivalent)",10,10,20,/prequal/vaccines/p/vaxigrip,19.64,-16.23,43.97,10.09,56.81,26.58,64.75,37.89,70.14,46.11
+280,VaxigripTetra,"Influenza, seasonal (Quadrivalent)",10,10,30,/prequal/vaccines/p/vaxigriptetra,19.67,-16.23,44.11,10.09,57.02,26.61,65.01,37.95,70.45,46.22
+283,Walrinvax®,Human Papillomavirus (Bivalent),1,20,168,/prequal/vaccines/p/walrinvaxr,32.35,-8.05,53.16,16.57,64.17,32.04,70.98,42.67,75.61,50.42
+284,Yellow Fever,Yellow Fever,5,50,20,/prequal/vaccines/p/yellow-fever,39.71,-3.12,58.19,20.35,67.96,35.09,74.01,45.21,78.12,52.59
+285,Yellow Fever,Yellow Fever,10,10,84,/prequal/vaccines/p/yellow-fever-0,19.96,-16.21,44.51,10.23,57.49,26.84,65.52,38.24,70.98,46.56
+286,ZyVac® TCV,Typhoid (Conjugate),1,50,42,/prequal/vaccines/p/zyvacr-tcv-0,39.76,-3.11,58.27,20.36,68.06,35.12,74.12,45.25,78.24,52.65
+287,ZyVac® TCV,Typhoid (Conjugate),5,50,42,/prequal/vaccines/p/zyvacr-tcv,39.76,-3.11,58.27,20.36,68.06,35.12,74.12,45.25,78.24,52.65

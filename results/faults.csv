@@ -1,0 +1,21 @@
+fault,result
+(no fault),passed
+Receipt allowed at the deadline,detected
+Return allowed before the deadline,detected
+Any party can receive,detected
+Holder not changed on receipt,detected
+Packing list not checked,detected
+List not checked when a carton is opened,detected
+Item can be taken out twice,detected
+Identifiers shared by all makers,detected
+Items taken out are not counted,detected
+Opened unit is not closed,detected
+Batch of a mixed pallet not carried over,detected
+Recalled unit can go to anyone,detected
+Recalled pack can be sold,detected
+Stop mark ignored,detected
+Stop mark not removed,detected
+Pallet stopped without a recall,detected
+Any participant can recall,detected
+Blocked party can act,detected
+Goods can be sent to a blocked party,detected
